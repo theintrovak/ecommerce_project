@@ -1,0 +1,131 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(90deg, #ffffff, #f3fb19);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    background-color: #00000024;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.5s ease;
+    
+    
+}
+
+.container:hover{
+    background-color: #00000024;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.753);
+    text-align: center;
+    transform: scale(1.1);
+
+
+
+}
+#products-list{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+#products-list button{
+    padding: 5px 10px;
+    background-color: #ff000000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease transform 0.3s ease;
+}
+#products-list button:hover{
+    background-color: #00000025;
+    transform: scale(1.1);
+    box-shadow: black 2px 2px 5px;
+}
+.product {
+    background-color: #00000024;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    transition: transform 0.5s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.product:hover{
+    transform: scale(1.1);
+}
+.product span{
+    margin-bottom: 10px;
+    color: #fff;
+}
+.product button{
+    padding: 5px 10px;
+    background-color: #ff000000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease transform 0.3s ease;
+}
+.product button:hover{
+    background-color: #00000025;
+    transform: scale(1.1);
+    box-shadow: black 2px 2px 5px;
+}
+.btn{
+    padding: 10px 20px;
+    background-color: #ff000000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease transform 0.3s ease;
+}
+.btn:hover{
+    background-color: #00000025;
+    transform: scale(1.1);
+    box-shadow: black 2px 2px 5px;
+}
+.hidden{
+    display: none;
+}
+.products{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0000004b;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    
+
+    transition: transform 0.5s ease;
+}
+.products:hover{
+    transform: scale(1.1);
+}
+.products button{
+    padding: 5px 10px;
+    background-color: #ff000000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease transform 0.3s ease;
+}
+.products button:hover{
+    background-color: #00000025;
+    transform: scale(1.1);
+    box-shadow: black 2px 2px 5px;
+}
+
+
